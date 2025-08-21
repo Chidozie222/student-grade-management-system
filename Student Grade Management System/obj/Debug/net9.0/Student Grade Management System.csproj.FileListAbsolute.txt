@@ -1,0 +1,14 @@
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\bin\Debug\net9.0\Student Grade Management System.exe
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\bin\Debug\net9.0\Student Grade Management System.deps.json
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\bin\Debug\net9.0\Student Grade Management System.runtimeconfig.json
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\bin\Debug\net9.0\Student Grade Management System.dll
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\bin\Debug\net9.0\Student Grade Management System.pdb
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.AssemblyInfoInputs.cache
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.AssemblyInfo.cs
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.csproj.CoreCompileInputs.cache
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.dll
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\refint\Student Grade Management System.dll
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.pdb
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\Student Grade Management System.genruntimeconfig.cache
+C:\Users\HomePC\Documents\Backend text\student grade management system\Student Grade Management System\obj\Debug\net9.0\ref\Student Grade Management System.dll
